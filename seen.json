@@ -350,13 +350,15 @@
     "32161",
     "32230",
     "32228",
-    "32350"
+    "32350",
+    "32367",
+    "32343"
   ],
   "page_hashes": {
-    "https://www.proof.xyz/": "1095c82600b99a9bc1b09ce3c5f744453f06c9365ed2037c2a80fc90fa51c327",
+    "https://www.proof.xyz/": "733f71159f6f00935025f41d0eb80ce714ac5a2b3cb8818961f01c331dc145e1",
     "https://www.orangedao.xyz/": "dd11b211d9c54add81202a0e31aea911893792f763ea7d89847664ebe29684c5",
-    "https://pibbss.ai/": "e5568e6bc8db5b122348c92f8cc808f47ff620b2780836e443ffd9b1577c505a",
-    "https://devpost.com/hackathons?status[]=upcoming&order_by=recently-added": "e6a3e21535181680e60402967ae329eb24950e4d51f3d3dbaa6b07c58779d1c2"
+    "https://pibbss.ai/": "ef18993d7e00b3aae5b8d0aa9a9e0eef901d3bc07230f57ad1d2fa65c05b7373",
+    "https://devpost.com/hackathons?status[]=upcoming&order_by=recently-added": "6aa788416c6a67e8f4183f60efe46e005cda2b84a6b3af5671af2ff3e64b5bc0"
   },
   "rss_item_ids": [
     "676f82cd003e900424e4748250c3ba162dc16c77bfd1181587f085c01a3752ad",
@@ -1866,6 +1868,15 @@
     "aea8a655d0ea3b4980b9dc6e681d586ef5c2bad5bb7119d86d45f03883506362",
     "0a34ec45e1ca3303ceeef8975ac451dde33c94625fd091e28ecbf9322107ed63",
     "ad654d8ce3a397fe3c314b04f9fb2fcddac8e9d15b0705bbbaf7a13c95d4df66",
-    "d634bd73e4ebfc132db749cd8fcbe74c5934ad1b86faf7febdfb9f419d666480"
+    "d634bd73e4ebfc132db749cd8fcbe74c5934ad1b86faf7febdfb9f419d666480",
+    "61625a1a809d7b81b13993f7056dc7d9c9e6eddaa1e67de106e1e7630a0ca6c8",
+    "cd9a18fa14c65f09371d78c24b5e47e92f4eca022b7e1d0376c03b0d0ba32b95",
+    "9617526fef0ba5070aae06ded8ac376f227d92c7a1b01a11f9e47f50376ad17a",
+    "24bda494ef4f9ea246014513e6d559eda108cd960e02881e56494b34c94537ae",
+    "8357f8dc35593289e7b93a68cd873bd4c2fa9fdbfdd945c8d1f1efd00a0b5973",
+    "551ebd54d48649f7ac06068ce5c1f3d1a0e212a56aabbb609d2227967e9cd395",
+    "6dc74c271aba698e404a0cf8e35be65f89b6465a3529de155d1393cc22e3adea",
+    "2eba38e97991ecc415af36db30c40e59b05795823f514a9fc3cdc2e15d821eea",
+    "b3556ea63dc8b69087ea382135725c2c1f581ccc04baeeca068280d3df071470"
   ]
 }
