@@ -370,12 +370,16 @@
     "32390",
     "32369",
     "32423",
-    "32285"
+    "32285",
+    "32355",
+    "32296",
+    "32372",
+    "32370"
   ],
   "page_hashes": {
-    "https://www.proof.xyz/": "827ae5f938d5e31aa0cc13f5fa2f19637ddb6ef86fbefed88a4b3a11fa76bdc5",
+    "https://www.proof.xyz/": "d94e59dd1dccbd710627297697a9bfe90417a891f2f4c53fa0fd56fbfc9ab32a",
     "https://www.orangedao.xyz/": "dd11b211d9c54add81202a0e31aea911893792f763ea7d89847664ebe29684c5",
-    "https://pibbss.ai/": "0231decdfb40b0e1f5d79b568ae1cfe6e334176856f8834956bfa4ce9faa3829",
+    "https://pibbss.ai/": "b6d4f3841f8939350160f63871f2370e3131665d145efdf1a50e59eac93f359f",
     "https://devpost.com/hackathons?status[]=upcoming&order_by=recently-added": "4014ef4f7594d966e02a4d19948982f7ec6d9c61bde26bf0d6ddc89a94fb0e9e"
   },
   "rss_item_ids": [
@@ -1976,6 +1980,12 @@
     "dcc20acc31abb4a407df041ea1b742fb35346fa823f36bb9a497ececd08bfc90",
     "76b73e68885b9e21b5034d07458227d91fe24da964cf340ad8280aacdecd8e5f",
     "2cf192843d476a26cc2005d8d1b33166452fa36dc99de74d727bc3ba68166fb6",
-    "43be3e492abb94128d177365617a0fb01af6e133c118e110eb9802824f9f192e"
+    "43be3e492abb94128d177365617a0fb01af6e133c118e110eb9802824f9f192e",
+    "9ec4247cb60e805949859e82411869733ce6938c2a1729d814dd573955af5f63",
+    "0b6e79809af7ffa7c521b4ecc33b36a41c701942354ea0b81cd02f38a09b7b26",
+    "73b8c0ca292cb7a5fc7ace880a331b37a1b8f07f364c93c0778fe10e9a498457",
+    "6e2bbc0f813779ebbb787f43a15b90ff71a4a6b2995e2bb190b497766ebf7c1d",
+    "a54ddd255e4185b1e46f99005c1b3a562bb48e2d0843866afade8fa3fa59a725",
+    "3132038f6b7352702b7a941efffae61e9e9e34186cb1ec23a77fbf3c1a78be90"
   ]
 }
